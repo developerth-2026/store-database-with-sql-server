@@ -1,0 +1,19 @@
+Database files
+
+*.mdf
+*.ldf
+*.bak
+
+IDE
+
+.vscode/
+.idea/
+
+OS
+
+.DS_Store
+Thumbs.db
+
+Logs
+
+*.log
